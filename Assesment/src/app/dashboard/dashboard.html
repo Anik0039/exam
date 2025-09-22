@@ -1,0 +1,59 @@
+<!-- <app-sidebar></app-sidebar> -->
+<mat-grid-list cols="3" rowHeight="1:1" gutterSize="16px" *ngIf="summary">
+  <mat-grid-tile>
+    <mat-card>
+      <mat-card-header>
+        <mat-card-title>Users</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        <h2>{{ summary.users }}</h2>
+      </mat-card-content>
+    </mat-card>
+  </mat-grid-tile>
+
+  <mat-grid-tile>
+    <mat-card>
+      <mat-card-header>
+        <mat-card-title>Roles</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        <h2>{{ summary.roles }}</h2>
+      </mat-card-content>
+    </mat-card>
+  </mat-grid-tile>
+
+  <mat-grid-tile>
+    <mat-card>
+      <mat-card-header>
+        <mat-card-title>Accounts</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        <h2>{{ summary.accounts }}</h2>
+      </mat-card-content>
+    </mat-card>
+  </mat-grid-tile>
+
+  <!-- Add more cards for other metrics -->
+
+  <mat-grid-tile>
+    <mat-card>
+      <mat-card-header>
+        <mat-card-title>Products</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        <h2>{{ summary.products }}</h2>
+      </mat-card-content>
+    </mat-card>
+  </mat-grid-tile>
+
+  <mat-grid-tile>
+    <mat-card>
+      <mat-card-header>
+        <mat-card-title>Onboarding</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        <h2>{{ summary.onboarding }}</h2>
+      </mat-card-content>
+    </mat-card>
+  </mat-grid-tile>
+</mat-grid-list>
